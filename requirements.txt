@@ -1,0 +1,4 @@
+opencv-python>=4.8
+numpy>=1.24
+scipy>=1.10
+# ffmpeg must be on PATH to write the annotated mp4 (or run with --no-video / --display)

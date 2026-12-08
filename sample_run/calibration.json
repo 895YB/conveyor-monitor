@@ -1,0 +1,29 @@
+{
+  "image_points": [
+    [
+      142.8,
+      428.1
+    ],
+    [
+      522.1,
+      201.7
+    ],
+    [
+      435.8,
+      112.2
+    ],
+    [
+      89.7,
+      301.8
+    ]
+  ],
+  "belt_length_mm": 1200.0,
+  "belt_width_mm": 400.0,
+  "flow_direction": "point0 -> point1",
+  "camera_xy_mm": [
+    280.0,
+    -560.0
+  ],
+  "count_line_mm": 600.0,
+  "note": "image_points = belt corners clicked in the image; they map to belt coords (0,0), (L,0), (L,W), (0,W) mm. camera_xy_mm = tape-measured camera mount position in the same belt coords (optional, used for height-parallax correction)"
+}
